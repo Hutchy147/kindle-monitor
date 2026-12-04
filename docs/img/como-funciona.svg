@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="820" height="300" rx="14" fill="#f4f2ed"/>
+  <!-- PC -->
+  <rect x="30" y="50" width="230" height="200" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="145" y="82" text-anchor="middle" font-size="18" font-weight="600" fill="#111">PC (Windows)</text>
+  <text x="50" y="118" font-size="14" fill="#333">server.py · puerto 8765</text>
+  <text x="50" y="146" font-size="13" fill="#555">mide cada 5 s: CPU, GPU,</text>
+  <text x="50" y="164" font-size="13" fill="#555">RAM, ventiladores, Steam, música</text>
+  <text x="50" y="192" font-size="13" fill="#555">dibuja la pantalla en</text>
+  <text x="50" y="210" font-size="13" fill="#555">16 grises (Pillow)</text>
+  <!-- flechas -->
+  <g stroke="#222" stroke-width="2" fill="none">
+    <path d="M520 112 L272 112"/><path d="M272 112 l10 -6 M272 112 l10 6"/>
+    <path d="M272 172 L520 172"/><path d="M520 172 l-10 -6 M520 172 l-10 6"/>
+  </g>
+  <text x="396" y="100" text-anchor="middle" font-size="13" fill="#333">cada 3 s: /estado ¿cambió algo?</text>
+  <text x="396" y="160" text-anchor="middle" font-size="13" fill="#333">solo si cambió: /pantalla.png</text>
+  <text x="396" y="205" text-anchor="middle" font-size="12" fill="#777">Wi-Fi, red local</text>
+  <!-- Kindle -->
+  <rect x="540" y="30" width="200" height="245" rx="16" fill="#3a3a3a"/>
+  <rect x="560" y="50" width="160" height="190" fill="#e9e7e1"/>
+  <text x="640" y="98" text-anchor="middle" font-size="40" font-weight="600" fill="#111">46°</text>
+  <text x="640" y="122" text-anchor="middle" font-size="11" letter-spacing="2" fill="#444">CPU</text>
+  <text x="640" y="172" text-anchor="middle" font-size="40" font-weight="600" fill="#111">61°</text>
+  <text x="640" y="196" text-anchor="middle" font-size="11" letter-spacing="2" fill="#444">GPU</text>
+  <text x="640" y="262" text-anchor="middle" font-size="13" fill="#ddd">Kindle 4</text>
+</svg>
