@@ -12,13 +12,7 @@
   <a href="#problemas-frecuentes">Problemas</a>
 </p>
 
-<p align="center">
-  <img src="docs/img/pantalla-clara.png" width="260" alt="Tema claro: CPU y GPU grandes, RAM, ventiladores y música">
-  &nbsp;
-  <img src="docs/img/pantalla-oscura.png" width="260" alt="Tema oscuro">
-  &nbsp;
-  <img src="docs/img/gato.png" width="260" alt="Con la PC apagada: un gatito durmiendo">
-</p>
+<p align="center"><img src="docs/img/hero.png" width="860" alt="El monitor en un Kindle 4: tema claro, tema oscuro y el gatito con la PC apagada"></p>
 
 ---
 
@@ -27,6 +21,8 @@
 Tenés un Kindle 4 (o uno de esa época) en un cajón. Lo enchufás a la PC y **no aparece como disco**, con ningún cable. Buscás cómo liberarlo y todas las guías empiezan con «copiá estos archivos por USB».
 
 Este repo es para eso. Hay dos caminos, y la PC hace lo mismo en los dos:
+
+<p align="center"><img src="docs/img/caminos.png" width="640" alt="A: por el navegador, sin liberar. B: liberado, a pantalla completa"></p>
 
 | | **A · Sin liberar** | **B · Liberado** |
 |---|---|---|

@@ -12,13 +12,7 @@
   <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-<p align="center">
-  <img src="docs/img/pantalla-clara.png" width="260" alt="Light theme: big CPU and GPU, RAM, fans and music">
-  &nbsp;
-  <img src="docs/img/pantalla-oscura.png" width="260" alt="Dark theme">
-  &nbsp;
-  <img src="docs/img/gato.png" width="260" alt="PC off: a sleeping kitten">
-</p>
+<p align="center"><img src="docs/img/hero.png" width="860" alt="The monitor on a Kindle 4: light theme, dark theme and the kitten when the PC is off"></p>
 
 > The on-screen labels and the code are in Spanish (CPU/GPU numbers need no translation).
 
@@ -29,6 +23,8 @@
 You have a Kindle 4 (or one from that era) in a drawer. You plug it into your PC and **it doesn't show up as a drive**, whatever cable you use. You look up how to jailbreak it and every guide starts with "copy these files over USB".
 
 This repo is for that. There are two paths, and the PC side is the same for both:
+
+<p align="center"><img src="docs/img/caminos.png" width="640" alt="A: through the browser, no jailbreak. B: jailbroken, full screen"></p>
 
 | | **A · No jailbreak** | **B · Jailbroken** |
 |---|---|---|
